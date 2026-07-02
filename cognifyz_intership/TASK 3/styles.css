@@ -1,0 +1,36 @@
+body{
+    background-color: lightblue;
+    font-family: Arial;
+}
+
+.container{
+    text-align: center;
+    width: 80%;
+    margin: auto;
+}
+
+h1{
+    color: darkblue;
+}
+
+img{
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Mobile View */
+
+@media (max-width: 600px){
+
+    body{
+        background-color: lightgreen;
+    }
+
+    h1{
+        font-size: 20px;
+    }
+
+    p{
+        font-size: 14px;
+    }
+}
